@@ -1,0 +1,448 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ADFGX Cipher Lab</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #08111f;
+            color: white;
+        }
+
+        header {
+            background: #111e30;
+            padding: 25px;
+            text-align: center;
+            border-bottom: 2px solid #36d6c2;
+        }
+
+        header h1 {
+            color: #36d6c2;
+            letter-spacing: 3px;
+        }
+
+        nav {
+            background: #142238;
+            padding: 15px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 12px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: #36d6c2;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 40px auto;
+            padding: 20px;
+        }
+
+        .hero {
+            background: #142238;
+            padding: 45px 20px;
+            text-align: center;
+            border-radius: 15px;
+            border: 1px solid #36d6c2;
+        }
+
+        .hero h2 {
+            color: #36d6c2;
+            font-size: 32px;
+        }
+
+        .hero p {
+            color: #b9c8d9;
+            line-height: 1.8;
+        }
+
+        .btn {
+            display: inline-block;
+            background: #36d6c2;
+            color: #08111f;
+            padding: 13px 25px;
+            border-radius: 7px;
+            text-decoration: none;
+            font-weight: bold;
+            margin-top: 15px;
+        }
+
+        .cards {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 20px;
+            margin-top: 30px;
+        }
+
+        .card {
+            background: #142238;
+            padding: 25px;
+            border-radius: 12px;
+            border: 1px solid #263951;
+            text-align: center;
+        }
+
+        .card h3 {
+            color: #36d6c2;
+        }
+
+        footer {
+            text-align: center;
+            background: #111e30;
+            padding: 20px;
+            margin-top: 50px;
+            color: #9aacc4;
+        }
+
+        @media(max-width:600px) {
+            nav a {
+                display: inline-block;
+                margin: 7px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>ADFGX CIPHER LAB</h1>
+    <p>Information Security & Cryptography Project</p>
+    <p>Student ID: 25021598-090</p>
+</header>
+
+<nav>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#features">Features</a>
+    <a href="#contact">Project</a>
+</nav>
+
+<div class="container">
+<section
+     class="hero" id="home">
+     <section class="hero" id="home">
+
+    <div class="student-info">
+        <h3>Project Submitted By</h3>
+        <p><strong>Name:</strong> Areesha Mazhar</p>
+        <p><strong>University:</strong> University of Gujrat</p>
+        <p><strong>Student ID:</strong> 2502****-090</p>
+        <p><strong>Subject:</strong> Information Security</p>
+    </div>
+
+    <h2>Welcome to ADFGX Cipher Lab</h2>
+
+    <p>
+        Explore the world of classical cryptography
+        through the historical ADFGX encryption algorithm.
+    </p>
+
+    <p>
+        Learn encryption, decryption, substitution,
+        transposition and cryptanalysis.
+    </p>
+
+    <a href="#features" class="btn">Explore Project</a>
+
+</section>
+        <h2>Welcome to ADFGX Cipher Lab</h2>
+
+        <p>
+            Explore the world of classical cryptography
+            through the historical ADFGX encryption algorithm.
+        </p>
+
+        <p>
+            Learn encryption, decryption, substitution,
+            transposition and cryptanalysis.
+        </p>
+
+        <a href="#features" class="btn">Explore Project</a>
+    </section>
+
+    <section id="about">
+        <h2 style="color:#36d6c2; margin-top:40px;">
+            About ADFGX Cipher
+        </h2>
+
+        <p>
+            The ADFGX cipher is a classical encryption technique
+            used by the German military during World War I.
+            It combines a 5x5 Polybius square with columnar
+            transposition to encrypt messages.
+        </p>
+    </section>
+
+    <section id="features">
+        <h2 style="color:#36d6c2; margin-top:40px;">
+            Project Features
+        </h2>
+
+        <div class="cards">
+
+            <div class="card">
+                <h3>Encryption</h3>
+                <p>Convert normal text into encrypted messages.</p>
+            </div>
+
+            <div class="card">
+                <h3>Decryption</h3>
+                <p>Recover the original message from ciphertext.</p>
+            </div>
+
+            <div class="card">
+                <h3>Polybius Square</h3>
+                <p>Understand the 5x5 substitution matrix.</p>
+            </div>
+
+            <div class="card">
+                <h3>Cryptanalysis</h3>
+                <p>Study attacks and weaknesses of the cipher.</p>
+            </div>
+
+        </div>
+    </section>
+
+    <section id="contact" style="margin-top:40px;">
+        <div class="card">
+            <h3>Project Details</h3>
+            <p>Project: ADFGX Cipher Lab</p>
+            <p>Student ID: 25021598-090</p>
+            <p>Technology: HTML, CSS and JavaScript</p>
+            <p>Subject: Information Security</p>
+        </div>
+    </section>
+
+</div>
+
+<footer>
+    <p>ADFGX Cipher Lab | Information Security Project</p>
+    <p>Student ID: 25021598-090</p>
+</footer>
+<section id="adfgx-tool" style="padding:30px;background:#17212b;color:white;border-radius:15px;margin:30px auto;max-width:800px;">
+  <h2>ADFGX Encryption & Decryption</h2>
+  <p>Enter your message and keyword to encrypt or decrypt.</p>
+
+  <label>Message:</label>
+  <textarea id="adfgx-message" placeholder="Enter your message..." style="width:100%;padding:12px;margin:10px 0;"></textarea>
+
+  <label>Keyword:</label>
+  <input id="adfgx-key" placeholder="Enter keyword" style="width:100%;padding:12px;margin:10px 0;">
+
+  <button id="adfgx-encrypt" style="padding:12px;margin:8px;background:#00bcd4;color:white;">Encrypt</button>
+  <button id="adfgx-decrypt" style="padding:12px;margin:8px;background:#16a085;color:white;">Decrypt</button>
+
+  <h3>Output:</h3>
+  <textarea id="adfgx-output" readonly style="width:100%;padding:12px;"></textarea>
+  <p id="adfgx-status"></p>
+</section>
+
+<script>
+(function () {
+  const labels = "ADFGX";
+  const alphabet = "ABCDEFGHIKLMNOPQRSTUVWXYZ";
+
+  const square = [
+    "A D F G X",
+    "A P H Q G",
+    "D M E A Y",
+    "F N O F D",
+    "G X K R C",
+    "X S L V T"
+  ];
+
+  const matrix = [
+    ["P","H","Q","G","M"],
+    ["E","A","Y","N","O"],
+    ["F","D","X","K","R"],
+    ["C","V","S","Z","W"],
+    ["B","T","U","I","L"]
+  ];
+
+  function keyOrder(key) {
+    return [...key].map((c,i)=>({c,i}))
+      .sort((a,b)=>a.c.localeCompare(b.c) || a.i-b.i)
+      .map(x=>x.i);
+  }
+
+  function clean(text) {
+    return text.toUpperCase().replace(/J/g,"I").replace(/[^A-Z]/g,"");
+  }
+
+  function encrypt(text,key) {
+  text = clean(text);
+  let pairs = "";
+
+  for (const ch of text) {
+    let found = false;
+
+    for (let r = 0; r < 5; r++) {
+      for (let c = 0; c < 5; c++) {
+        if (matrix[r][c] === ch) {
+          pairs += labels[r] + labels[c];
+          found = true;
+        }
+      }
+    }
+
+    if (!found) throw Error("Character not found: " + ch);
+  }
+
+  const order = keyOrder(key);
+  let result = "";
+
+  for (const col of order) {
+    for (let i = col; i < pairs.length; i += key.length) {
+      result += pairs[i];
+    }
+  }
+
+  return result;
+}
+
+  function decrypt(text,key) {
+    text = text.toUpperCase().replace(/[^ADFGX]/g,"");
+    if (text.length % 2 !== 0) throw Error("Invalid ciphertext length.");
+
+    const n = text.length;
+    const k = key.length;
+    const rows = Math.ceil(n/k);
+    const remainder = n%k;
+    const order = keyOrder(key);
+    const columns = Array(k).fill("");
+
+    let pos = 0;
+    for (const col of order) {
+      const size = Math.floor(n/k) + (col < remainder ? 1 : 0);
+      columns[col] = text.slice(pos,pos+size);
+      pos += size;
+    }
+
+    let pairs = "";
+    for (let r=0; r<rows; r++) {
+      for (let c=0; c<k; c++) {
+        if (r < columns[c].length) pairs += columns[c][r];
+      }
+    }
+
+    let result = "";
+    for (let i=0; i<pairs.length; i+=2) {
+      const r = labels.indexOf(pairs[i]);
+      const c = labels.indexOf(pairs[i+1]);
+      if (r<0 || c<0 || !matrix[r] || !matrix[r][c])
+        throw Error("Invalid ciphertext.");
+      result += matrix[r][c];
+    }
+    return result;
+  }
+
+  const message = document.getElementById("adfgx-message");
+  const key = document.getElementById("adfgx-key");
+  const output = document.getElementById("adfgx-output");
+  const status = document.getElementById("adfgx-status");
+
+  document.getElementById("adfgx-encrypt").onclick = function() {
+    try {
+      if (!clean(message.value) || !key.value.trim())
+        throw Error("Enter a message and keyword.");
+      output.value = encrypt(message.value,key.value.toUpperCase().replace(/[^A-Z]/g,""));
+      status.textContent = "Encryption successful!";
+    } catch(e) { status.textContent = e.message; }
+  };
+
+  document.getElementById("adfgx-decrypt").onclick = function() {
+    try {
+      const k = key.value.toUpperCase().replace(/[^A-Z]/g,"");
+      if (!message.value.trim() || !k)
+        throw Error("Enter ciphertext and keyword.");
+      output.value = decrypt(message.value,k);
+      status.textContent = "Decryption successful!";
+    } catch(e) { status.textContent = e.message; }
+  };
+})();
+</script>
+<section id="cipher-study" class="section">
+  <h2>ADFGX Cipher - Complete Study</h2>
+
+  <h3>1. How ADFGX Cipher Works</h3>
+  <p>
+    ADFGX is a classical encryption cipher. It uses a 5x5
+    Polybius square containing letters A to Z (I and J share
+    one position). Each letter is converted into two symbols:
+    A, D, F, G or X. After that, columnar transposition is
+    performed using a secret key.
+  </p>
+
+  <h3>2. Limitations and Drawbacks</h3>
+  <ul>
+    <li>It is not secure against modern computers.</li>
+    <li>It can be attacked using frequency analysis.</li>
+    <li>Repeated patterns may reveal information.</li>
+    <li>It is difficult to protect long-term secret data.</li>
+  </ul>
+
+  <h3>3. Attacks on ADFGX Cipher</h3>
+  <ul>
+    <li><b>Brute Force Attack:</b> Trying possible keys to
+    find the correct key.</li>
+    <li><b>Frequency Analysis:</b> Studying repeated letters
+    and patterns in encrypted text.</li>
+    <li><b>Known-Plaintext Attack:</b> Comparing known original
+    text with its encrypted version.</li>
+  </ul>
+
+  <h3>4. Countermeasures</h3>
+  <ul>
+    <li>Use strong and secret keys.</li>
+    <li>Avoid reusing the same key.</li>
+    <li>Use modern encryption algorithms for real security.</li>
+    <li>Do not use ADFGX to protect sensitive information.</li>
+  </ul>
+
+  <h3>5. Real-Life Applications</h3>
+  <p>
+    ADFGX was historically used by the German military
+    during World War I to protect military messages.
+    Today, it is mainly used for learning cryptography,
+    understanding classical encryption and studying
+    encryption techniques.
+  </p>
+</section>
+<section id="adfgx-matrix" class="section">
+  <h2>ADFGX 5×5 Polybius Matrix</h2>
+
+  <p>
+    Each letter is represented by two coordinates
+    using A, D, F, G and X. I and J share one position.
+  </p>
+
+  <table border="1">
+    <tr>
+      <th></th>
+      <th>A</th><th>D</th><th>F</th><th>G</th><th>X</th>
+    </tr>
+    <tr><th>A</th><td>P</td><td>H</td><td>Q</td><td>G</td><td>M</td></tr>
+    <tr><th>D</th><td>E</td><td>A</td><td>Y</td><td>N</td><td>O</td></tr>
+    <tr><th>F</th><td>F</td><td>D</td><td>X</td><td>K</td><td>R</td></tr>
+    <tr><th>G</th><td>C</td><td>V</td><td>S</td><td>Z</td><td>W</td></tr>
+    <tr><th>X</th><td>B</td><td>T</td><td>U</td><td>I</td><td>L</td></tr>
+  </table>
+</section>
+</body>
+</html>
